@@ -2,10 +2,6 @@
 
 An interactive **Power BI dashboard** built to analyze coffee shop sales performance and identify trends across revenue, transactions, products, time, and store locations.
 
-## 📊 Dashboard Preview
-
-![Coffee Shop Sales Dashboard](dashboard.png)
-
 ## 🎯 Project Objective
 
 The goal of this project is to transform coffee shop transaction data into an interactive dashboard that provides useful business insights and makes it easier to understand sales performance.
